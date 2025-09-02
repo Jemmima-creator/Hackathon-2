@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodEase - Mind Relief</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>MoodEase </h1>
+    <p>Your digital companion for mental wellness and calmness</p>
+  </header>
+
+  <main>
+    <!-- Mood Input -->
+    <section class="mood-input">
+      <form id="moodForm">
+        <label for="moodInput">How are you feeling today?</label>
+        <input type="text" id="moodInput" placeholder="e.g., stressed, anxious, happy" required>
+        <button type="submit">Get AI Suggestions</button>
+      </form>
+    </section>
+
+    <!-- Suggestions Section -->
+    <section class="suggestions">
+      <h2>Suggestions ✨</h2>
+      <div id="tipsContainer"></div>
+      <button id="premiumBtn" class="premium-btn">💎 Unlock Premium Tips</button>
+    </section>
+
+    <!-- Saved Tips Section -->
+    <section class="saved-tips">
+      <h2>Saved Tips </h2>
+      <div id="savedTipsContainer"></div>
+    </section>
+
+    <!-- Journal Section -->
+    <section class="journal">
+      <h2>Journal </h2>
+      <textarea id="journalEntry" placeholder="Write about your thoughts..."></textarea>
+      <button onclick="saveJournal()">Save Entry</button>
+      <div id="journalEntries"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built  for Hackathon 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

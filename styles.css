@@ -1,0 +1,204 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff, #fcd1d1);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #4a148c;
+  text-shadow: 2px 2px 6px #ffffffaa;
+  margin-bottom: 10px;
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  0% { text-shadow: 2px 2px 6px #ffffffaa; }
+  100% { text-shadow: 2px 2px 12px #ff8a80; }
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #444;
+}
+
+/* Form */
+form {
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  margin-bottom: 25px;
+  width: 100%;
+  max-width: 500px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: bold;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 15px;
+  background: #e0f7fa;
+  font-size: 1rem;
+}
+
+form input:focus {
+  outline: none;
+  background: #b2ebf2;
+  box-shadow: 0 0 10px #4dd0e1;
+}
+
+form button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #42a5f5, #7e57c2);
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #7e57c2, #42a5f5);
+}
+
+/* Tips & Saved Tips */
+#tipsContainer, #savedTipsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.tip-card {
+  background: linear-gradient(145deg, #ffffffdd, #f3f4f6dd);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tip-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.tip-card p {
+  font-size: 1rem;
+  color: #333;
+}
+
+.tip-card button {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #ff8a65, #ffb74d);
+  color: white;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.tip-card button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(90deg, #ffb74d, #ff8a65);
+}
+
+/* Premium button */
+.premium-btn {
+  margin-top: 20px;
+  padding: 16px 28px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #ff6e7f, #bfe9ff);
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.premium-btn:hover {
+  transform: scale(1.08);
+  background: linear-gradient(90deg, #bfe9ff, #ff6e7f);
+}
+
+/* Journal */
+.journal textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 14px;
+  border-radius: 18px;
+  border: none;
+  margin-bottom: 12px;
+  background: #e0f7fa;
+  font-size: 1rem;
+  resize: vertical;
+  box-shadow: inset 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+.journal button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #ff8a65, #ffb74d);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.journal button:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  form, .journal textarea {
+    width: 90%;
+  }
+}
